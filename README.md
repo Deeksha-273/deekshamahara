@@ -3,7 +3,7 @@
 ** I am interested in DSA web development AI,ML.**
 
 **🔭 Currently:** learning Web Dev and DSA
-**⚡ Fun:** Sketching and competitive programming
+**⚡ Fun:** Sketching and sleeping
 
 # Skills: Python , C++ , JavaScript , HTML , CSS , MySQL
 
