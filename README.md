@@ -5,7 +5,7 @@
 **🔭 Currently:** learning Web Dev and DSA
 **⚡ Fun:** Sketching and sleeping
 
-# Skills: Python , C++ , JavaScript , HTML , CSS , MySQL
+# Skills: Python , C++ , React , JavaScript , HTML , CSS , MySQL
 
 
 ## Featured projects
