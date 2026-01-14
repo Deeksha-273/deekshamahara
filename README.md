@@ -1,6 +1,6 @@
 # Deeksha Mahara
 # Hi, I'm Deeksha 👋
-** I am interested in DSA web development AI,ML.**
+** I am interested in DSA web development AI,ML.
 
 **🔭 Currently:** learning Web Dev and DSA
 **⚡ Fun:** Sketching and sleeping
